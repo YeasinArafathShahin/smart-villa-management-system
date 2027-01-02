@@ -91,27 +91,8 @@ The prototype explores how known identities can be enrolled and how uncertain or
 
 The project can be understood through the following components:
 
-```text
-             SMART VILLA SYSTEM
-                     |
-          Flutter-Based Application
-                     |
-       +-------------+-------------+
-       |             |             |
-    Dashboard    Device Control  Security
-       |             |             |
-       +-------------+-------------+
-                     |
-             Assistant Interface
-                     |
-           Machine Learning Layer
-                /         \
-               /           \
-        NLP Command     Face Recognition
-        Classification  and Visitor Handling
-```
+<img width="1536" height="1024" alt="Smart Villa System Architecture" src="https://github.com/user-attachments/assets/0b4d2fa9-5271-4291-8e01-67aa962dc926" />
 
-The Flutter application provides the user interface and prototype control logic, while the Python scripts contain the separate machine-learning experiments.
 
 ---
 
